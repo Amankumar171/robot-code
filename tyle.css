@@ -1,0 +1,48 @@
+body{
+text-align:center;
+font-family:Arial;
+background:#222;
+color:white;
+}
+
+#gameArea{
+width:500px;
+height:500px;
+background:black;
+margin:auto;
+position:relative;
+overflow:hidden;
+border:3px solid white;
+}
+
+#robot{
+width:50px;
+height:50px;
+background:cyan;
+position:absolute;
+bottom:10px;
+left:220px;
+border-radius:10px;
+}
+
+#enemy{
+width:40px;
+height:40px;
+background:red;
+position:absolute;
+top:0;
+left:200px;
+border-radius:50%;
+}
+
+.bullet{
+width:8px;
+height:20px;
+background:yellow;
+position:absolute;
+}
+footer{
+    margin-top:70px;
+    font-size:14px;
+    color:#ccc;
+}

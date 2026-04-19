@@ -1,0 +1,102 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#f0f0f0;
+}
+
+.robot{
+    position:relative;
+    width:200px;
+    margin:50px auto;
+}
+
+.head{
+    width:120px;
+    height:80px;
+    background:#555;
+    margin:auto;
+    border-radius:10px;
+    position:relative;
+}
+
+.eye{
+    width:20px;
+    height:20px;
+    background:white;
+    border-radius:50%;
+    position:absolute;
+    top:30px;
+}
+
+.left{
+    left:25px;
+}
+
+.right{
+    right:25px;
+}
+
+.body{
+    width:140px;
+    height:120px;
+    background:#777;
+    margin:5px auto;
+    border-radius:10px;
+}
+
+.arm{
+    width:30px;
+    height:100px;
+    background:#666;
+    position:absolute;
+    top:90px;
+}
+
+.left-arm{
+    left:-30px;
+    animation:moveArm 2s infinite;
+}
+
+.right-arm{
+    right:-30px;
+    animation:moveArm 2s infinite;
+}
+
+.leg{
+    width:40px;
+    height:100px;
+    background:#444;
+    position:absolute;
+    bottom:-100px;
+}
+
+.left-leg{
+    left:40px;
+}
+
+.right-leg{
+    right:40px;
+}
+
+@keyframes moveArm{
+    0%{transform:rotate(0deg);}
+    50%{transform:rotate(30deg);}
+    100%{transform:rotate(0deg);}
+}
+
+footer{
+    margin-top:80px;
+    font-size:14px;
+    color:#333;
+    text-shadow: #444 1px 1px 2px;
+}
+button{
+    margin: 65px auto 0;
+    padding:10px 20px;
+    font-size:16px;
+    border:none;
+    border-radius:5px;
+    background-color:#555;
+    color:rgba(15, 46, 90, 0.61);
+    cursor:pointer;
+}
